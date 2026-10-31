@@ -19,8 +19,8 @@ class DownloadService{
         //     await this.downloadMusic(music.title, artist)
         // }
         const total = discographyList.length;
-        const completed = 0;
-        const failed = 0;
+        let completed = 0;
+        let failed = 0;
 
         const toastId = toast.loading(`Downloading album: 0/${total}`);
 

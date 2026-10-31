@@ -6,7 +6,8 @@ async function downloadController(req, res) {
     const {title, artist} = req.body;
 
     try {
-        const musicDir = path.join(os.homedir(), 'johnmusic');
+        // const musicDir = path.join(os.homedir(), 'johnmusic');
+        const musicDir = process.env.DOWNLOAD_DIR
         const filePath = await DownloadMusic.download(title, artist, musicDir);
         
         return res.status(200).json({message: 'Music downloaded successfully'});
