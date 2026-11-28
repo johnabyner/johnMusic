@@ -1,179 +1,177 @@
 # 🎵 JohnMusic
 
 ![Status](https://img.shields.io/badge/status-in__development-yellow)
-![React](https://img.shields.io/badge/frontend-React-20232a?logo=react\&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/backend-Node.js-339933?logo=node.js\&logoColor=white)
-![Express](https://img.shields.io/badge/server-Express-000000?logo=express\&logoColor=white)
-![Zustand](https://img.shields.io/badge/state-Zustand-443e38?logo=react\&logoColor=white)
-![React Router](https://img.shields.io/badge/routing-React_Router-CA4245?logo=react-router\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/language-JavaScript-F7DF1E?logo=javascript\&logoColor=black)
+![React](https://img.shields.io/badge/frontend-React-20232a?logo=react&logoColor=%2361DAFB)
+![Node.js](https://img.shields.io/badge/backend-Node.js-339933?logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/server-Express-000000?logo=express&logoColor=white)
+![Zustand](https://img.shields.io/badge/state-Zustand-443e38?logo=react&logoColor=white)
+![JavaScript](https://img.shields.io/badge/language-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Docker](https://img.shields.io/badge/container-Docker-2496ED?logo=docker&logoColor=white)
 
-> A modern full-stack music catalog platform built with React and Node.js. JohnMusic delivers a fast and seamless browsing experience, allowing users to search for artists and explore organized discographies through a responsive single-page application architecture.
+> A modern full-stack music discovery and downloading platform built with React and Node.js. Explore artists, browse discographies, listen to music, access lyrics, and download individual tracks or entire albums through a modern interface.
 
 ---
 
-## 📷 Screenshots & Application Preview
+## 📷 Screenshots
 
-### Main Interface & Search View
+### Home
+<img width="1920" height="1080" alt="Home" src="https://github.com/user-attachments/assets/5b68afa1-c6eb-440e-a0ee-b1c6cc2b61bb" />
 
-![JohnMusic Main Interface](https://github.com/user-attachments/assets/cd21909f-e392-428d-b72b-687468c7d869)
+### Search
+<img width="1920" height="1080" alt="searchPage" src="https://github.com/user-attachments/assets/0552948f-0fc7-4796-910e-172e89a7d757" />
 
-### Discography Section
+### Artist Overview
+<img width="1920" height="1080" alt="artistPage" src="https://github.com/user-attachments/assets/7604251a-1bf0-45c9-b78c-91de03f605cc" />
+<img width="1920" height="1080" alt="artistPage2" src="https://github.com/user-attachments/assets/fff941fa-80f0-4c4c-95ed-51f17d5da806" />
 
-![JohnMusic Discography Grid](https://github.com/user-attachments/assets/b2d5e5b5-2fcf-42d8-8a78-e127680ab2e9)
+### Artist Discography
+<img width="1920" height="1080" alt="artistShowMoreDiscography" src="https://github.com/user-attachments/assets/51e35b69-e498-4c50-8ce4-957edc472017" />
 
-### Interactive Discography Layout
+### Album Details
+<img width="1920" height="1080" alt="album" src="https://github.com/user-attachments/assets/a8092b1c-0551-49ba-bc2f-2678a9a742b5" />
 
-Clicking on Albums, EPs, or Singles currently opens a "Coming Soon" music preview screen, demonstrating the future direction of detailed release exploration.
 ---
 
 ## 📖 About the Project
 
-JohnMusic is a modern full-stack web application designed for music enthusiasts who want to quickly explore artists and their discographies. The platform combines a decoupled Express backend with a high-performance React frontend to provide smooth navigation and dynamic content loading without full-page refreshes.
+JohnMusic is a full-stack music platform designed to bring music discovery and downloading together in one place.
 
-The application organizes releases into categories such as Albums, EPs, and Singles, making it easier to browse extensive music catalogs while maintaining excellent performance and responsiveness.
+The application allows users to search for artists, explore their discographies, browse albums and releases, listen to individual tracks, access available lyrics, and download music.
+
+With a React frontend and an Express backend, JohnMusic combines dynamic navigation, global state management, and asynchronous operations into a responsive music experience.
 
 ---
 
 ## 🚀 Technologies Used
 
 ### Frontend
-
-* React 19
-* React Router DOM
-* Zustand
-* Vite
-* Lucide React
-* JavaScript
+- React 19
+- Vite
+- React Router DOM
+- Zustand
+- Tailwind CSS
+- shadcn/ui
+- Lucide React
+- JavaScript
 
 ### Backend
+- Node.js
+- Express
+- SpotDL
+- LRCLIB API
+- dotenv
+- CORS
 
-* Node.js
-* Express
-* CORS
-* dotenv
-
-### Development Tools
-
-* Concurrently
-* Nodemon
-* ESLint
+### Infrastructure
+- Docker
+- Docker Compose
+- Nginx
 
 ---
 
 ## ⚡ Technical Highlights
 
-* **Global State Management:** Uses Zustand to manage artist data and application state with minimal boilerplate and efficient reactivity.
-* **Client-Side Routing:** React Router enables smooth navigation without page reloads.
-* **Full-Stack Architecture:** Frontend and backend are fully decoupled, improving maintainability and scalability.
-* **Performance-Oriented Design:** Asynchronous data fetching and optimized rendering ensure a responsive user experience.
-* **Component-Based Development:** Reusable React components simplify maintenance and future feature expansion.
-* **Environment-Based Configuration:** Sensitive credentials are managed through environment variables.
+- **Global State Management:** Zustand manages shared application state, including music playback, artist information, and search data.
+- **Client-Side Routing:** React Router enables navigation between pages without full-page reloads.
+- **Music Downloading:** SpotDL handles individual track and full-album downloads.
+- **Download Progress Tracking:** Individual track progress is displayed during album downloads.
+- **Lyrics Integration:** LRCLIB provides available lyrics, including synchronized LRC lyrics.
+- **API Architecture:** A dedicated Express backend handles application requests and external service integrations.
+- **Containerization:** Docker Compose orchestrates the frontend and backend services.
+- **Reverse Proxy:** Nginx routes frontend requests to the backend API.
 
 ---
 
 ## 🖥️ Features
 
-* Artist search functionality.
-* Dynamic discography browsing.
-* Organized release categories (Albums, EPs, and Singles).
-* Interactive release cards.
-* Responsive and modern user interface.
-* Global state management using Zustand.
-* Fast client-side navigation with React Router.
-* Concurrent frontend and backend development workflow.
+- Artist search and discovery.
+- Dynamic artist pages.
+- Discography browsing.
+- Organized music releases (Albums, EPs, and Singles).
+- Album details and track listings.
+- Music playback.
+- Lyrics integration through LRCLIB.
+- Support for synchronized LRC lyrics when available.
+- Individual music downloads.
+- Full-album downloads.
+- Individual track progress during album downloads.
+- Download notifications for progress, success, and errors.
+- Dismissible download notifications.
+- Responsive interface and client-side navigation.
 
 ---
 
-## ⚙️ How to Run
+## 🐳 Running with Docker
 
 ### Prerequisites
 
-* Node.js (v16 or higher recommended)
-* npm
+- Docker
+- Docker Compose
 
-### Installation
-
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/johnabyner/johnMusic.git
-```
-
-Navigate to the project directory:
-
-```bash
 cd johnMusic
 ```
 
-Install dependencies:
+### 2. Configure environment variables
 
-```bash
-npm install
-cd frontend && npm install
-cd ../backend && npm install
-```
-
----
-
-## 🔐 Environment Variables
-Before running the application, create the following environment files.
-
-### Backend (`backend/.env`)
+Create a `.env` file in the project root:
 
 ```env
 PORT=3333
 FRONTEND_URL=http://localhost:5173
+VITE_API_URL=/api
 ```
-
-### Frontend (`frontend/.env`)
-
-```env
-VITE_API_URL=http://localhost:3333
-```
-
-### Variable Description
 
 | Variable | Description |
-|-----------|-------------|
-| `PORT` | Backend server port |
-| `FRONTEND_URL` | Allowed frontend origin for CORS |
-| `VITE_API_URL` | Backend API URL consumed by the frontend |
+|---|---|
+| `PORT` | Backend server port. |
+| `FRONTEND_URL` | Frontend URL used for CORS configuration. |
+| `VITE_API_URL` | Backend API base path used by the frontend. |
 
----
-
-## ▶️ Running the Application
-
-Start both frontend and backend simultaneously:
+### 3. Build and start the application
 
 ```bash
-npm start
+docker compose up -d --build
 ```
 
-Or run them individually:
+### 4. Access JohnMusic
 
-Backend:
+Open the `FRONTEND_URL` configured in your `.env` file in your browser.
+
+For example:
+
+```text
+http://localhost:5173
+```
+
+### Useful Docker Commands
+
+**View container logs:**
 
 ```bash
-npm run dev:backend
+docker compose logs -f
 ```
 
-Frontend:
+**Stop the application:**
 
 ```bash
-npm run dev:frontend
+docker compose down
 ```
 
----
+**Restart the application:**
 
-## 🛠️ Future Improvements
+```bash
+docker compose restart
+```
 
-* Real-time tracklist display.
-* Favorites and playlist management.
-* User authentication and profiles.
-* Persistent user preferences.
-* Enhanced music discovery features.
-* Improved mobile experience.
+**Rebuild and restart:**
+
+```bash
+docker compose up -d --build --force-recreate
+```
 
 ---
 
@@ -181,9 +179,8 @@ npm run dev:frontend
 
 **John Abyner**
 
-GitHub: https://github.com/johnabyner
-
-LinkedIn: https://www.linkedin.com/in/johnabyner/
+- GitHub: https://github.com/johnabyner
+- LinkedIn: https://www.linkedin.com/in/johnabyner/
 
 ---
 
